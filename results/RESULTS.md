@@ -231,8 +231,23 @@ with the paper's qualitative description.
   (`EXP10_CANDIDATE_TICKERS` in `src/config.py`, not a list published by the
   paper), ranked by current Massive market capitalization and kept if they
   have price history over the full 2010–2024 window. No candidate was
-  excluded for any reason other than this ranking cutoff, so the exclusion
-  cannot explain the lower cumulative value reported above.
+  excluded for any reason other than this ranking cutoff. The sensitivity of
+  the result to the universe size was checked directly by rerunning the same
+  2010–2024 window with all 99 resolvable candidates (`EXP10_UNIVERSE_SIZE_RUN`
+  = 99 instead of 40): the mean per-period Γ fell from 0.0021 to 0.0018 and the
+  cumulative Γ fell from 0.39 to 0.33, i.e. enlarging the universe moves the
+  cumulative level further from, not closer to, the paper's ≈2.5, so a
+  narrower universe is not the cause of the lower cumulative value above; the
+  lag-1 autocorrelation of \|Γ\| rose from 0.20 to 0.29 and all five lags
+  became positive, so a larger universe does strengthen the volatility-
+  clustering pattern. Since enlarging the universe cannot explain the
+  cumulative gap, it is attributed instead to the 49 years of history
+  (1962–2009) omitted by the executed sample period, which excludes the
+  1970s stagflation, the 1987 crash and the 2000–2002 dot-com decline visible
+  in the paper's Figure 2; this cause was not isolated further because
+  extending the sample before 2010 for the full candidate pool would require
+  resolving IPO and delisting dates CRSP's point-in-time ranking would
+  otherwise supply.
 - **Experiment 10 — 20-day period count:** the paper does not state a precise
   number of trading days per calendar year or per 20-day period beyond "20-day
   periods"; the executed pipeline follows Appendix A literally by splitting
