@@ -1,0 +1,18 @@
+{
+  "helmholtz_identity": {
+    "max_abs_diff": 4.440892098500626e-16,
+    "passed": true
+  },
+  "variational_representation": {
+    "closed_form_value_max_abs_diff": 2.220446049250313e-16,
+    "numeric_optimizer_value_max_abs_diff": 6.247177319895769e-07,
+    "maximizer_max_abs_diff": 0.00031305968596351263,
+    "passed": true
+  },
+  "gibbs_variational_principle": {
+    "value_max_abs_diff": 8.458493313190374e-05,
+    "minimizer_max_abs_diff": 0.0008326337061791422,
+    "passed": true
+  },
+  "all_properties_verified": true
+}

@@ -1,0 +1,102 @@
+{
+  "diagonal_varying_mean": {
+    "pi_star": [
+      0.06905898606676387,
+      0.21588899807973,
+      0.31102341161018676,
+      0.40402860424331943
+    ],
+    "J_star": 0.022596868741819903,
+    "pi_G": [
+      0.18735904827557445,
+      0.2171321887893222,
+      0.25990752078880575,
+      0.3356012421462976
+    ],
+    "kelly_star": 0.02490501588250389,
+    "pi_star_dot_m": 0.001849935097909815,
+    "pi_G_dot_m": 0.0027687471295825207,
+    "first_order_condition_min_gap": -9.209301074220022e-05,
+    "first_order_condition_passed": true,
+    "equality_gap_at_pi_star": 0.0,
+    "equality_at_pi_star_passed": true,
+    "kelly_ratio_min_gap": -4.886356558531091e-05,
+    "kelly_ratio_inequality_passed": true,
+    "remark_4_9_lower_exposure_passed": true,
+    "corollary_4_8_min_gap": 0.0007521144181161775,
+    "corollary_4_8_passed": true,
+    "superdifferential_residual": [
+      0.9981386784845825,
+      0.9982421579128372,
+      0.9981230428832328,
+      0.9981236037734321
+    ],
+    "superdifferential_on_support_values": [
+      0.9981386784845825,
+      0.9982421579128372,
+      0.9981230428832328,
+      0.9981236037734321
+    ],
+    "superdifferential_off_support_values": [],
+    "superdifferential_on_support_mean": 0.9981568707635212,
+    "superdifferential_on_support_std": 4.963837972231425e-05,
+    "superdifferential_on_support_constant": true,
+    "superdifferential_off_support_bounded": true,
+    "lemma_c6_passed": true,
+    "passed": true
+  },
+  "correlated": {
+    "pi_star": [
+      0.07845046714957,
+      0.23917640627392725,
+      0.3127005579311994,
+      0.36967256864530346
+    ],
+    "J_star": 0.01425818846537319,
+    "pi_G": [
+      0.24110645359783833,
+      0.2378452385930765,
+      0.24525904710892507,
+      0.2757892607001601
+    ],
+    "kelly_star": 0.01697179138527575,
+    "pi_star_dot_m": 0.002079214315783292,
+    "pi_G_dot_m": 0.0033328066552657794,
+    "first_order_condition_min_gap": -0.00010429987345439429,
+    "first_order_condition_passed": true,
+    "equality_gap_at_pi_star": 0.0,
+    "equality_at_pi_star_passed": true,
+    "kelly_ratio_min_gap": -4.182951908604515e-05,
+    "kelly_ratio_inequality_passed": true,
+    "remark_4_9_lower_exposure_passed": true,
+    "passed": true
+  },
+  "constant_mean": {
+    "pi_star": [
+      0.12685819654963937,
+      0.19001280002403073,
+      0.28700058431690006,
+      0.3961284191094299
+    ],
+    "J_star": 0.014996972885806387,
+    "pi_G": [
+      0.12562311611170796,
+      0.19118206274783278,
+      0.28720532982539126,
+      0.39598949131506805
+    ],
+    "kelly_star": 0.04499695599376421,
+    "pi_star_dot_m": 0.03,
+    "pi_G_dot_m": 0.030000000000000002,
+    "first_order_condition_min_gap": -3.957935237286492e-05,
+    "first_order_condition_passed": true,
+    "equality_gap_at_pi_star": 0.0,
+    "equality_at_pi_star_passed": true,
+    "kelly_ratio_min_gap": -4.9969817250250514e-05,
+    "kelly_ratio_inequality_passed": true,
+    "constant_mean_pi_star_vs_pi_G_max_abs_diff": 0.0012350804379314129,
+    "remark_4_9_agreement_passed": true,
+    "passed": true
+  },
+  "all_properties_verified": true
+}

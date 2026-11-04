@@ -1,0 +1,42 @@
+{
+  "log_generator_equals_excess_growth_rate": {
+    "max_abs_diff": 3.3306690738754696e-16,
+    "passed": true
+  },
+  "non_log_generators_do_not_reduce": {
+    "mean_abs_diff_square": 0.41461300838647475,
+    "mean_abs_diff_sqrt": 0.06009909224963744,
+    "fraction_trials_substantial_square": 1.0,
+    "fraction_trials_substantial_sqrt": 0.98,
+    "passed": true
+  },
+  "condition_D2_vanishing": {
+    "value": 1.1102230246251565e-16,
+    "passed": true
+  },
+  "condition_D3_numeraire": {
+    "log_max_abs_diff": 5.551115123125783e-16,
+    "square_max_abs_diff": 6.652282276444968,
+    "sqrt_max_abs_diff": 0.05081129298731235,
+    "log_satisfies_D3": true,
+    "square_fails_D3": true,
+    "sqrt_fails_D3": true,
+    "passed": true
+  },
+  "condition_D4_affine": {
+    "n_points_sampled": 40,
+    "residual_norm": 5.155181016790419e-16,
+    "relative_residual": 3.3581063275638225e-13,
+    "passed": true
+  },
+  "cauchy_equation_step": {
+    "k_alpha_affine_max_spread": 2.220446049250313e-16,
+    "cauchy_equation_max_abs_diff": 0.0,
+    "passed": true
+  },
+  "proposition_3_13_unweighted_exponential_mean": {
+    "max_abs_diff": 8.881784197001252e-16,
+    "passed": true
+  },
+  "all_properties_verified": true
+}

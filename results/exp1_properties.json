@@ -1,0 +1,38 @@
+{
+  "permutation_invariance": {
+    "max_abs_diff": 3.608224830031759e-16,
+    "passed": true
+  },
+  "support_dependence": {
+    "max_abs_diff": 0.0,
+    "passed": true
+  },
+  "numeraire_invariance": {
+    "max_abs_diff": 1.27675647831893e-15,
+    "passed": true
+  },
+  "chain_rule_plain": {
+    "max_abs_diff": 4.440892098500626e-16,
+    "passed": true
+  },
+  "chain_rule_general": {
+    "max_abs_diff": 5.967448757360216e-16,
+    "passed": true
+  },
+  "taylor_approximation": {
+    "error_over_scale_sq": {
+      "0.1": 0.006405778993819024,
+      "0.01": 0.0006227230201077324,
+      "0.001": 5.33665052897755e-05,
+      "0.0001": 6.659699128246736e-06
+    },
+    "passed": true
+  },
+  "nonnegativity_and_vanishing": {
+    "min_gamma_over_all_trials": 5.757722951249544e-05,
+    "nonnegative": true,
+    "zero_on_constants_max_abs": 4.440892098500626e-16,
+    "zero_on_constants_passed": true
+  },
+  "all_properties_verified": true
+}

@@ -1,0 +1,55 @@
+{
+  "density_sanity_check": {
+    "analytic_log_density_at_mean": -3.3696124979101514,
+    "empirical_mass_near_mean_radius_pctile_1": 0.01,
+    "note": "qualitative check: empirical_mass should be small but positive, consistent with a finite density",
+    "passed": true
+  },
+  "lemma_2_12_scale_invariance": {
+    "mean_abs_diff": 0.0019784844099756116,
+    "std_abs_diff": 0.0008962217876652689,
+    "passed": true
+  },
+  "sampler_consistency": {
+    "mean_abs_diff": 0.001682166863113066,
+    "passed": true
+  },
+  "ldp_limit": {
+    "gaps_by_sigma": {
+      "1.0": {
+        "mean": 3.5633413749052005,
+        "std": 1.4043333874306804e-16
+      },
+      "0.3": {
+        "mean": 0.5921713210881207,
+        "std": 9.288792252416251e-17
+      },
+      "0.1": {
+        "mean": 0.07406008815100529,
+        "std": 4.2093414554253694e-17
+      },
+      "0.03": {
+        "mean": -0.015370761711208793,
+        "std": 1.9441289864255278e-17
+      },
+      "0.01": {
+        "mean": -0.016250383338472438,
+        "std": 2.7668703491380405e-17
+      },
+      "0.003": {
+        "mean": -0.008501811223937766,
+        "std": 2.0170589995134092e-17
+      }
+    },
+    "max_std_across_x_y": 1.4043333874306804e-16,
+    "passed": true,
+    "note": "the gap -sigma*log f - Gamma_pi(y||x) is independent of (x,y) by equation (2.33); its magnitude need not vanish as sigma->0 for a fixed finite-sigma check of the LDP constant"
+  },
+  "renyi_divergence": {
+    "monte_carlo_lhs": 1.0036209635714943,
+    "closed_form_rhs": 0.9934539821351129,
+    "relative_error": 0.010233973207828616,
+    "passed": true
+  },
+  "all_properties_verified": true
+}

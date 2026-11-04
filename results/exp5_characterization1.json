@@ -1,0 +1,30 @@
+{
+  "lemma_3_5": {
+    "max_abs_diff": 5.551115123125783e-16,
+    "passed": true
+  },
+  "gamma_satisfies_A1_A4": {
+    "A1_permutation_max_abs_diff": 2.220446049250313e-16,
+    "A4_vanishing_max_abs": 2.220446049250313e-16,
+    "passed": true
+  },
+  "variance_counterexample_A5_necessary": {
+    "satisfies_A1": true,
+    "satisfies_A4": true,
+    "chain_rule_lhs": 1.7407135221395378,
+    "chain_rule_rhs": 2.0612507423354196,
+    "chain_rule_gap": 0.3205372201958818,
+    "fails_chain_rule_A5": true,
+    "passed": true
+  },
+  "entropy_augmented_counterexample_A4_necessary": {
+    "chain_rule_lhs": 3.686776107760638,
+    "chain_rule_rhs": 3.686776107760637,
+    "chain_rule_gap": 8.881784197001252e-16,
+    "satisfies_chain_rule_A5": true,
+    "vanishing_value_on_constants": 2.1701416194821084,
+    "fails_vanishing_A4": true,
+    "passed": true
+  },
+  "all_properties_verified": true
+}
