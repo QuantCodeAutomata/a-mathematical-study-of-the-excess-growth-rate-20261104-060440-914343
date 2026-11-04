@@ -148,9 +148,9 @@ Source: Section 4.2, Theorem 4.6, Corollary 4.8, Remark 4.9, Appendix C.2 (Lemma
 | Correlated Σ: same four checks | all pass (see json) | reproduced |
 | Constant-mean case: π* = π^G | max abs diff 1.2e-3 (Monte Carlo noise) | reproduced |
 
-The Monte Carlo estimator uses `EXP9_N_MC_RUN` = 20,000 draws (paper leaves
-the sample size unspecified; `EXP9_N_MC_PAPER` = 100,000, as suggested in the
-implementation notes, is selectable but not required for these
+The Monte Carlo estimator uses `EXP9_N_MC_RUN` = 20,000 draws (the paper
+leaves the sample size for E[.] unspecified; `EXP9_N_MC_PAPER` = 100,000 is a
+selectable, more accurate reference size, not required for the
 order-of-magnitude identities to hold within the residuals reported above).
 
 ## Experiment 10 — Empirical Excess Growth Rate of the US Stock Market
@@ -191,9 +191,9 @@ with the paper's qualitative description.
 - **Experiment 9:** the paper does not specify a distribution for the
   log-return vector r or a Monte Carlo sample size. A diagonal- and a
   correlated-covariance multivariate-normal model were used, with
-  `EXP9_N_MC_RUN` = 20,000 Monte Carlo draws (reduced from the
-  `EXP9_N_MC_PAPER` = 100,000 suggested in the implementation notes, to keep
-  the multi-start SLSQP optimization fast); the reported residuals already
+  `EXP9_N_MC_RUN` = 20,000 Monte Carlo draws (reduced from the more accurate
+  `EXP9_N_MC_PAPER` = 100,000 reference size to keep the multi-start SLSQP
+  optimization fast); the reported residuals already
   satisfy the paper's inequalities, so the full 100,000-draw configuration
   was not re-run. It can be selected by setting `EXP9_N_MC_RUN =
   EXP9_N_MC_PAPER` in `src/config.py`.

@@ -38,7 +38,7 @@ EXP3_SEED = 3  # RNG seed for the random pi used, not specified in the paper
 # ---------------------------------------------------------------------------
 EXP4_SEED = 4  # RNG seed, not specified in the paper
 EXP4_DIMENSIONS = (2, 3, 4)  # simplex dimensions n used for the checks
-EXP4_SIGMAS = (1.0, 0.3, 0.1, 0.03, 0.01, 0.003)  # noise-parameter sequence sigma -> 0, from "uncertainties"
+EXP4_SIGMAS = (1.0, 0.3, 0.1, 0.03, 0.01, 0.003)  # noise-parameter sequence sigma -> 0; the paper states the limit sigma -> 0 but not a concrete numerical range
 EXP4_MC_SAMPLES = 200000  # Monte Carlo sample size for the Renyi-divergence estimator, not specified in the paper
 EXP4_REDUCTION_SAMPLES = 50000  # samples used to check the Dirichlet reduction (Lemma 2.12), not specified in the paper
 

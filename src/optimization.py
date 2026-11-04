@@ -6,8 +6,9 @@ Proposition C.4, and the expected-objective maximization of Section 4.2
 (Theorem 4.6) together with the classical growth-optimal portfolio. These
 closed-form and first-order-condition results are specific to the paper.
 scipy.optimize.minimize (SLSQP) is used only as the numerical optimizer over
-the simplex, which is the natural tool for a constrained convex program and
-is explicitly suggested by the paper's implementation notes.
+the simplex, which is the natural tool for the constrained concave program
+of Sections 4.1-4.2; the paper does not prescribe a particular numerical
+solver.
 """
 from __future__ import annotations
 

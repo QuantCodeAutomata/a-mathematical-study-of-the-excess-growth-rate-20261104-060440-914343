@@ -1,6 +1,6 @@
 # A Mathematical Study of the Excess Growth Rate
 
-Reproduction of selected experiments from **"A Mathematical Study of the
+Reproduction of ten experiments from **"A Mathematical Study of the
 Excess Growth Rate"** by Steven Campbell and Ting-Kam Leonard Wong.
 
 This repository implements, from the paper's equations, the excess growth

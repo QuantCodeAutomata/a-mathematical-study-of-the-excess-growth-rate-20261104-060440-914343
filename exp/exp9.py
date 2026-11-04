@@ -12,11 +12,12 @@ coincide), and the superdifferential-constancy property of Lemma C.6.
 Results are written to ``results/exp9_expected_optimization.json`` and a
 scatter plot to ``results/exp9_expected_optimization.png``.
 
-Monte Carlo sample-size note: the paper's implementation notes suggest
-EXP9_N_MC_PAPER = 100000 samples; this experiment is executed with
-EXP9_N_MC_RUN = 20000 samples to keep runtime short. This is an
-executed-configuration reduction for speed, not a deviation from any
-formula in the paper.
+Monte Carlo sample-size note: the paper does not specify a sample size for
+the expectation E[.]; EXP9_N_MC_PAPER = 100000 is used as a generously
+accurate reference size, while this experiment is executed with
+EXP9_N_MC_RUN = 20000 draws to keep runtime short. This is a configuration
+choice for an unspecified parameter, not a deviation from any formula in
+the paper.
 """
 from __future__ import annotations
 

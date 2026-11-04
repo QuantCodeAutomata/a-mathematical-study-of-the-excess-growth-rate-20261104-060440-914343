@@ -1,6 +1,6 @@
 # Repository guide for coding agents
 
-This repository reproduces selected experiments from **"A Mathematical Study
+This repository reproduces ten experiments from **"A Mathematical Study
 of the Excess Growth Rate"** (Campbell and Wong). It verifies the paper's
 mathematical identities (permutation/numéraire invariance, chain rules,
 Helmholtz free energy, relative entropy, large deviations for the scaled
